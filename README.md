@@ -54,12 +54,6 @@ Microsoft Learn modules completed so far (Nov 2026), each with a Microsoft Learn
 - [Introduction to Transact-SQL](https://learn.microsoft.com/api/achievements/share/en-us/ShahzaibNaeem-3998/NEYAVMZF?sharingId=D425EAF489873CC9)
 - [Sort and filter results in T-SQL](https://learn.microsoft.com/api/achievements/share/en-us/ShahzaibNaeem-3998/2SQ54MWV?sharingId=D425EAF489873CC9)
 - [Combine multiple tables with JOINs in T-SQL](https://learn.microsoft.com/api/achievements/share/en-us/ShahzaibNaeem-3998/YK7DUBLR?sharingId=D425EAF489873CC9)
+- [Write Subqueries in T-SQL](https://learn.microsoft.com/api/achievements/share/en-us/ShahzaibNaeem-3998/97HEWKLU?sharingId=D425EAF489873CC9)
 
 These are course completion badges, not certifications.
-
-## Next
-
-Practise joins, GROUP BY and window functions on the SalesLT tables as part of the 24-week plan, starting with the Microsoft Learn T-SQL modules.
-
-Contact: LinkedIn only.
-
