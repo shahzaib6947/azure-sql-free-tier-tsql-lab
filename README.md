@@ -57,6 +57,7 @@ Microsoft Learn modules completed so far (Nov 2026), each with a Microsoft Learn
 - [Write Subqueries in T-SQL](https://learn.microsoft.com/api/achievements/share/en-us/ShahzaibNaeem-3998/97HEWKLU?sharingId=D425EAF489873CC9)
 - [Use built-in functions and GROUP BY in Transact-SQL](https://learn.microsoft.com/api/achievements/share/en-us/ShahzaibNaeem-3998/NEYJ4EDF?sharingId=D425EAF489873CC9)
 - [Query and modify data with Transact-SQL](https://learn.microsoft.com/api/achievements/share/en-us/ShahzaibNaeem-3998/97HSH57U?sharingId=D425EAF489873CC9) (learning path)
+- [Create tables, views, and temporary objects](https://learn.microsoft.com/api/achievements/share/en-us/ShahzaibNaeem-3998/97H6V4GU?sharingId=D425EAF489873CC9)
 
 These are course completion badges, not certifications.
 
